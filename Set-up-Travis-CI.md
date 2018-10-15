@@ -33,6 +33,6 @@ Tip: This key should not be encrypted, nor wrapped in single quote marks.
 ## Add the package to CC Menu (optional)
 
 1. https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname > Trigger Build
-1. CCMenu > Preferences > + > Feed URL: `https://api.travis-ci.org/repositories/dotherightthing/wpdtrt-yourpluginname/cc.xml`
+1. CCMenu > Preferences > + > Feed URL: `https://api.travis-ci.org/repositories/dotherightthing/wpdtrt-yourpluginname/cc.xml` (note: feed is only valid if Travis has been run at least once)
 
 Tip: [CCMenu](http://ccmenu.org/) displays the build status of projects on a continuous integration server as an item in the Mac's menu bar
