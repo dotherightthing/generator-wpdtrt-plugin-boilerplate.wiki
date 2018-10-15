@@ -24,7 +24,7 @@ This prevents failures when running Composer installs with a lot of nested depen
 
 1. Name: `GH_TOKEN`
 1. Value: <https://github.com/settings/tokens> > Generate new token
-1. Token description: `automatic releases for yourtravisname/wpdtrt-yourpluginname`
+1. Token description: `GH_TOKEN for yourtravisname/wpdtrt-yourpluginname`
 1. Select scopes > repo > `public_repo`
 1. Add the generated key to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables
 
