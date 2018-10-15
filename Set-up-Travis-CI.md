@@ -12,7 +12,7 @@
 1. https://travis-ci.org/profile/yourtravisusername
 1. Sync account
 1. Flick the `wpdtrt-yourpluginname` repository switch to 'on'
-1. This adds a commit hook to https://github.com/~/wpdtrt-yourpluginname/settings/installations
+1. This adds a commit hook to https://github.com/~/wpdtrt-yourpluginname/settings/hooks
 
 ## Set up Github API token for Travis CI
 
