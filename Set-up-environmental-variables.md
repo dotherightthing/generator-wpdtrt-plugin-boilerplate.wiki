@@ -6,20 +6,32 @@
 
 ***
 
-## Github API token
+## Generate tokens
 
-### Generate token
+### Github API token
 
 An API token provides access to a higher rate limit for API requests, of 5000 requests per hour (usually 60 per hour). This prevents failures when running Composer installs with a lot of nested dependencies.
 
 The API token also provides the necessary permissions for the CI to deploy the release zip.
 
 1. Name: `GH_TOKEN`
-1. Value: <https://github.com/settings/tokens> > Generate new token
-1. Token description: `GH_TOKEN for yourtravisname/wpdtrt-yourpluginname`
-1. Select scopes > repo > `public_repo`
+1. View [your Personal Access Tokens](https://github.com/settings/tokens)
+1. Generate new token
+1. Note: `GH_TOKEN for yourtravisname/wpdtrt-yourpluginname`
+1. Select scopes: `repo` > `public_repo`
+1. Generate token
+1. Copy the generated token
 
-### Store the token on your local system
+### Tenon API key
+
+An API token provides access to the Tenon.io accessibility testing engine.
+
+1. Name: `TENON_API_KEY`
+1. [Register](https://tenon.io/register.php), if you don't already have an account
+1. View [your API Key](https://tenon.io/user/apikey.php)
+1. Copy the token
+
+## Store the tokens on your local system
 
 This allows you to use the Yeoman generator on your local system.
 
@@ -30,12 +42,13 @@ This allows you to use the Yeoman generator on your local system.
   ```
 3. Add this line to store the token there:
   ```
-  export GH_TOKEN='your_token'
+  export GH_TOKEN='token_value'
+  export TENON_API_KEY='token_value'
   ```
 4. Save the changes and exit nano: `CONTROL+X, Y(es), ENTER`
 5. Close and reopen the Terminal
 
-### Store the token in Travis
+## Store the tokens in Travis
 
 This allows you to run CI builds.
 
