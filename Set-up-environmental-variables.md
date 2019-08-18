@@ -6,7 +6,9 @@
 
 ***
 
-## Set up Github API token
+## Github API token
+
+### Generate token
 
 An API token provides access to a higher rate limit for API requests, of 5000 requests per hour (usually 60 per hour). This prevents failures when running Composer installs with a lot of nested dependencies.
 
@@ -17,7 +19,7 @@ The API token also provides the necessary permissions for the CI to deploy the r
 1. Token description: `GH_TOKEN for yourtravisname/wpdtrt-yourpluginname`
 1. Select scopes > repo > `public_repo`
 
-## Store the token on your local system
+### Store the token on your local system
 
 This allows you to use the Yeoman generator on your local system.
 
@@ -32,7 +34,7 @@ This allows you to use the Yeoman generator on your local system.
   ```
 4. Save the changes and exit: `CONTROL+X, Y(es), ENTER`
 
-## Store the token in Travis
+### Store the token in Travis
 
 This allows you to run CI builds.
 
