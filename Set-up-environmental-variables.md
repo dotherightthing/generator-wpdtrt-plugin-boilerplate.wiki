@@ -21,14 +21,16 @@ The API token also provides the necessary permissions for the CI to deploy the r
 
 This allows you to use the Yeoman generator on your local system.
 
-```
-# 1. Open your bash profile:
-# $ nano ~/.bash_profile
-# 2. Add this line to store the token there:
-export GH_TOKEN='your_token'
-# 3. Save the changes:
-# CONTROL+X, Y(es), ENTER
-```
+1. Open Terminal
+2. Open your bash profile:
+  ```
+  nano ~/.bash_profile
+  ```
+3. Add this line to store the token there:
+  ```
+  export GH_TOKEN='your_token'
+  ```
+4. Save the changes and exit: `CONTROL+X, Y(es), ENTER`
 
 ## Store the token in Travis
 
