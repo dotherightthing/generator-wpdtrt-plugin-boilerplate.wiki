@@ -22,6 +22,20 @@ The API token also provides the necessary permissions for the CI to deploy the r
 1. Generate token
 1. Copy the generated token
 
+### MySQL credentials
+
+These three MySQL credentials are required to create and manage databases.
+
+1. Name: `WPUNIT_DB_USER` (`DB_USER` in `wp-config.php)
+1. Name: `WPUNIT_DB_PASS` (`DB_PASSWORD` in `wp-config.php)
+1. Name: `WPUNIT_DB_HOST` (`DB_HOST` in `wp-config.php)
+
+Consult your local LAMP stack (or `wp-config`) for these values.
+
+Tip: I have my `WPUNIT_DB_HOST` set to `127.0.0.1` rather than `localhost`. I'm not sure if this makes a difference or not.
+
+See also [DTRT WordPress Plugin Boilerplate: Testing & Debugging](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Testing-&-Debugging#environmental-variables-1425).
+
 ### Tenon API key
 
 An API token provides access to the Tenon.io accessibility testing engine.
