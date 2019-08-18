@@ -36,4 +36,4 @@ This allows you to use the Yeoman generator on your local system.
 
 This allows you to run CI builds.
 
-1. Add the generated key to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables
+See: [Set up Travis CI](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-Travis-CI)
