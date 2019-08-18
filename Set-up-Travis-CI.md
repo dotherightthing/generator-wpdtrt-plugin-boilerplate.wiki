@@ -16,7 +16,7 @@
 
 ## Add Github API token
 
-See: [Set up environmental variables(https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables#store-the-token-in-travis).
+See: [Set up environmental variables](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables#store-the-token-in-travis).
 
 1. Add the generated key to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables
 
