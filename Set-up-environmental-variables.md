@@ -56,8 +56,11 @@ This allows you to use the Yeoman generator on your local system.
   ```
 3. Add these lines to store the tokens there:
   ```
-  export GH_TOKEN="token_value"
-  export TENON_API_KEY="token_value"
+  export GH_TOKEN="your_value"
+  export TENON_API_KEY="your_value"
+  export WPUNIT_DB_USER="your_value"
+  export WPUNIT_DB_PASS="your_value"
+  export WPUNIT_DB_HOST="your_value"
   ```
 4. Save the changes and exit nano: `CONTROL+X, Y(es), ENTER`
 5. Close and reopen the Terminal
