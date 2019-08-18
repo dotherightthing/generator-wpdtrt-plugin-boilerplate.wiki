@@ -14,12 +14,12 @@
 1. Flick the `wpdtrt-yourpluginname` repository switch to 'on'
 1. This adds a commit hook to https://github.com/~/wpdtrt-yourpluginname/settings/hooks
 
-## Add Github API token
+## Add API tokens
 
 1. [Set up environmental variables](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables)
-2. Add the `GH_TOKEN` to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables
+2. Add the `GH_TOKEN` and `TENON_API_KEY` to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables
 
-Tip: This key should not be encrypted, nor wrapped in single quote marks.
+Tip: These tokens should not be encrypted, nor wrapped in single quote marks.
 
 ## Add the package to CC Menu (optional)
 
