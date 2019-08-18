@@ -32,7 +32,8 @@ This allows you to use the Yeoman generator on your local system.
   ```
   export GH_TOKEN='your_token'
   ```
-4. Save the changes and exit: `CONTROL+X, Y(es), ENTER`
+4. Save the changes and exit nano: `CONTROL+X, Y(es), ENTER`
+5. Close and reopen the Terminal
 
 ### Store the token in Travis
 
