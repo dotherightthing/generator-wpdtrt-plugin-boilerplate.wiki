@@ -54,7 +54,7 @@ This allows you to use the Yeoman generator on your local system.
   ```
   nano ~/.bash_profile
   ```
-3. Add these lines to store the tokens there:
+3. Add these lines to store the tokens there (`export`ing a variable causes it to be inherited by subsequently started processes in the shell session):
   ```
   export GH_TOKEN="your_value"
   export TENON_API_KEY="your_value"
