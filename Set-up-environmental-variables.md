@@ -47,7 +47,7 @@ An API token provides access to the Tenon.io accessibility testing engine.
 
 ## Store the tokens on your local system
 
-This allows you to use the Yeoman generator on your local system.
+This allows you to run builds and use the Yeoman generator on your local system.
 
 1. Open Terminal
 2. Open your bash profile:
@@ -58,9 +58,9 @@ This allows you to use the Yeoman generator on your local system.
   ```
   export GH_TOKEN="your_value"
   export TENON_API_KEY="your_value"
-  export WPUNIT_DB_USER="your_value"
-  export WPUNIT_DB_PASS="your_value"
   export WPUNIT_DB_HOST="your_value"
+  export WPUNIT_DB_PASS="your_value"
+  export WPUNIT_DB_USER="your_value"
   ```
 4. Save the changes and exit nano: `CONTROL+X, Y(es), ENTER`
 5. Close and reopen the Terminal
