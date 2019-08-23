@@ -18,11 +18,11 @@
 
 1. [Set up environmental variables](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables)
 2. Add the following keys to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables:
-  1. `GH_TOKEN`
-  1. `TENON_API_KEY`
-  1. `WPUNIT_DB_HOST = `localhost`
-  1. `WPUNIT_DB_PASS` = (blank)
-  1. `WPUNIT_DB_USER` = `root`
+   1. `GH_TOKEN`
+   1. `TENON_API_KEY`
+   1. `WPUNIT_DB_HOST = `localhost`
+   1. `WPUNIT_DB_PASS` = (blank)
+   1. `WPUNIT_DB_USER` = `root`
 
 Tip: These tokens should not be encrypted, nor wrapped in single quote marks.
 
