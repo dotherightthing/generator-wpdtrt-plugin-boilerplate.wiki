@@ -23,9 +23,9 @@
    1. `WPUNIT_DB_HOST` = `"localhost"`
    1. `WPUNIT_DB_USER` = `"root"`
 
-Note: `WPUNIT_DB_PASS` has a blank value, so can't be set in the settings interface. Travis will fallback to `""` when the script runs.
-
 Tip: These tokens and their values should not be encrypted, nor wrapped in quote marks.
+
+Note: `WPUNIT_DB_PASS` is also required. But as it has a blank value, it can't be set in the settings interface. Travis will fallback to `""` when the script runs.
 
 ## Add the package to CC Menu (optional)
 
