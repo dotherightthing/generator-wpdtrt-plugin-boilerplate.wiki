@@ -14,7 +14,7 @@
 1. Flick the `wpdtrt-yourpluginname` repository switch to 'on'
 1. This adds a commit hook to https://github.com/~/wpdtrt-yourpluginname/settings/hooks
 
-## Add API tokens & database credentials
+## Add API tokens & Database credentials
 
 1. [Set up environmental variables](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables)
 2. Add the following keys to https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname/settings > Environmental Variables:
