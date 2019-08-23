@@ -24,7 +24,7 @@
    1. `WPUNIT_DB_PASS` = `""`
    1. `WPUNIT_DB_USER` = `"root"`
 
-Tip: These tokens should not be encrypted, nor wrapped in single quote marks.
+Tip: These tokens should not be encrypted, nor wrapped in quote marks.
 
 ## Add the package to CC Menu (optional)
 
