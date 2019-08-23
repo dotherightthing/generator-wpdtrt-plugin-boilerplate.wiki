@@ -26,9 +26,9 @@ The API token also provides the necessary permissions for the CI to deploy the r
 
 These three MySQL credentials are required to create and manage databases.
 
-1. Name: `WPUNIT_DB_USER` (`DB_USER` in `wp-config.php`)
-1. Name: `WPUNIT_DB_PASS` (`DB_PASSWORD` in `wp-config.php`)
 1. Name: `WPUNIT_DB_HOST` (`DB_HOST` in `wp-config.php`)
+1. Name: `WPUNIT_DB_PASS` (`DB_PASSWORD` in `wp-config.php`)
+1. Name: `WPUNIT_DB_USER` (`DB_USER` in `wp-config.php`)
 
 Consult your local LAMP stack (or `wp-config`) for these values.
 
