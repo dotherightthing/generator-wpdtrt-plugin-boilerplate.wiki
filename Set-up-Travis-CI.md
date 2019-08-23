@@ -21,7 +21,7 @@
   1. `GH_TOKEN`
   1. `TENON_API_KEY`
   1. `WPUNIT_DB_HOST = `localhost`
-  1. `WPUNIT_DB_PASS = 
+  1. `WPUNIT_DB_PASS` = (blank)
   1. `WPUNIT_DB_USER` = `root`
 
 Tip: These tokens should not be encrypted, nor wrapped in single quote marks.
