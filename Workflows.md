@@ -89,7 +89,7 @@ This process is also automated:
 
 1. Backup the existing plugin folder to `old`
 1. Generate a `new` plugin using the information in `old/readme.txt`
-1. [DiffMerge](https://www.sourcegear.com/diffmerge/): Preferences > Use File Suffix Filters: `css`
+1. [DiffMerge](https://www.sourcegear.com/diffmerge/): Preferences > Use File Suffix Filters: `css lock`
 1. DiffMerge: Preferences > Use Filename Filters: `*-es5.js`
 1. DiffMerge: Preferences > Use Sub-folder Filters: `node_modules vendor`
 1. DiffMerge: File > Open Folder Diff
