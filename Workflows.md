@@ -43,7 +43,7 @@ This process is also automated:
 1. `./generators/app/index.js` runs (the Yeoman script)
 1. `./expect.sh` pushes `ENTER` for each of the generator customisation prompts
 1. `./generators/app/index.js` scaffolds a plugin
-1. `./generators/app/index.js` runs the install script in `package.json`
+1. `./generators/app/index.js` runs the `installplugin` script in `package.json`
 1. `./install.sh` configures `composer` & `yarn`
 1. `./install.sh` installs `composer` & `yarn` dependencies
 1. `./install.sh` runs the build script in `package.json`
@@ -60,7 +60,7 @@ This process is also automated:
 1. `./generators/app/index.js` runs (the Yeoman script)
 1. User pushes `ENTER` for each of the generator customisation prompts
 1. `./generators/app/index.js` scaffolds a plugin
-1. `./generators/app/index.js` runs the install script in `package.json`
+1. `./generators/app/index.js` runs the `installplugin` script in `package.json`
 1. `./install.sh` configures `composer` & `yarn`
 1. `./install.sh` installs `composer` & `yarn` dependencies
 1. `./install.sh` runs the build script in `package.json`
@@ -77,7 +77,7 @@ This process is also automated:
 1. n/a (plugin is already generated)
 1. n/a (plugin is already generated)
 1. n/a (plugin is already generated)
-1. User runs `install` script in `package.json`
+1. User runs `installplugin` script in `package.json`
 1. `./install.sh` configures `composer` & `yarn`
 1. `./install.sh` installs `composer` & `yarn` dependencies
 1. `./install.sh` runs the build script in `package.json`
