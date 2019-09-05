@@ -26,7 +26,7 @@ This process is also automated:
 1. `./travis-yo.sh` creates a directory for the generated plugin
 1. `./travis-yo.sh` switches to the generated plugin directory
 1. `./travis-yo.sh` launches `./expect.sh`
-1. `./expect.sh` runs yo `wpdtrt-plugin-generator`
+1. `./expect.sh` runs `yo wpdtrt-plugin-generator`
 1. `./generators/app/index.js` runs (the Yeoman script)
 1. `./expect.sh` pushes `ENTER` for each of the generator customisation prompts
 1. `./generators/app/index.js` scaffolds a plugin
@@ -61,7 +61,7 @@ This process is also automated:
 
 1. n/a (plugin is already generated)
 1. User switches to the generated plugin directory
-1. n/a (user can interact directly)
+1. n/a (plugin is already generated)
 1. n/a (plugin is already generated)
 1. n/a (plugin is already generated)
 1. n/a (plugin is already generated)
