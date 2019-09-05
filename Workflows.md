@@ -2,7 +2,7 @@
 
 ### Status
 
-* Up to date @ 0.8.11
+* Up to date @ 0.8.13
 
 ***
 
@@ -88,7 +88,7 @@ This process is also automated:
 ### Migrate a legacy generated plugin to the latest boilerplate
 
 1. Backup the existing plugin folder to `old`
-1. Generate a `new` plugin using the information in `old/readme.txt`
+1. Generate a `new` plugin using the information in `old/package.json`
 1. [DiffMerge](https://www.sourcegear.com/diffmerge/): Preferences > Use File Suffix Filters: `css lock`
 1. DiffMerge: Preferences > Use Filename Filters: `*-es5.js`
 1. DiffMerge: Preferences > Use Sub-folder Filters: `node_modules vendor`
