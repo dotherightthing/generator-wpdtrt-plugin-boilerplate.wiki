@@ -36,7 +36,6 @@ This process is also automated:
 1. `./install.sh` runs the build script in `package.json`
 1. `gulp` runs `./vendor/dotherightthing/gulpfile-loader.js`
 1. `./vendor/dotherightthing/gulpfile-loader.js` loads `gulpfile.babel.js`
-1. `gulp` runs `./vendor/dotherightthing/gulpfile.babel.js`
 1. `./vendor/dotherightthing/gulpfile.babel.js` runs the `build` task series
 
 ### Scaffold a plugin manually
@@ -54,7 +53,6 @@ This process is also automated:
 1. `./install.sh` runs the build script in `package.json`
 1. `gulp` runs `./vendor/dotherightthing/gulpfile-loader.js`
 1. `./vendor/dotherightthing/gulpfile-loader.js` loads `gulpfile.babel.js`
-1. `gulp` runs `./vendor/dotherightthing/gulpfile.babel.js`
 1. `./vendor/dotherightthing/gulpfile.babel.js` runs the `build` task series
 
 ### Reinstall plugin dependencies manually
@@ -72,5 +70,4 @@ This process is also automated:
 1. `./install.sh` runs the build script in `package.json`
 1. `gulp` runs `./vendor/dotherightthing/gulpfile-loader.js`
 1. `./vendor/dotherightthing/gulpfile-loader.js` loads `gulpfile.babel.js`
-1. `gulp` runs `./vendor/dotherightthing/gulpfile.babel.js`
 1. `./vendor/dotherightthing/gulpfile.babel.js` runs the `build` task series
