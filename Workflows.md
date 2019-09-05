@@ -84,3 +84,18 @@ This process is also automated:
 1. `gulp` runs `./vendor/dotherightthing/gulpfile-loader.js`
 1. `./vendor/dotherightthing/gulpfile-loader.js` loads `gulpfile.babel.js`
 1. `./vendor/dotherightthing/gulpfile.babel.js` runs the `build` task series
+
+### Migrate a legacy generated plugin to the latest boilerplate
+
+1. Backup the existing plugin folder to `old`
+1. Generate a `new` plugin using the information in `old/readme.txt`
+1. Delete `new/node_modules`
+1. Delete `new/vendor`
+1. [DiffMerge](https://www.sourcegear.com/diffmerge/): File > Open Folder Diff
+1. Left folder: `new`
+1. Right folder: `old`
+1. OK
+1. Double click each result in the list (in red)
+1. Check whether `wpdtrt-plugin-boilerplate` now handles this code. This could be the case with config files, where the config in the generated plugin links to a more comprehensive config in the boilerplate
+1. Decide whether any remaining differences are generic or plugin specific. If they are generic, add them to `wpdtrt-plugin-boilerplate` if possible, otherwise to `generator-wpdtrt-plugin-boilerplate`
+1. TO FINISH
