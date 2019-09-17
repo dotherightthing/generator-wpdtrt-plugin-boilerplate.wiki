@@ -2,7 +2,7 @@
 
 ### Status
 
-* Up to date @ 0.8.13
+* Up to date @ `generator-wpdtrt-plugin-boilerplate 0.8.13`
 
 ***
 
