@@ -48,9 +48,11 @@ An API token provides access to the Tenon.io accessibility testing engine.
 ### Cypress.io test recording
 
 1. Name: `CYPRESS_RECORD_KEY`
-1. Click on the *Runs* tab of your project within the *Test Runner* (`./node_modules/.bin/cypress open`)
+1. Open the Cypress *Test Runner*: `./node_modules/.bin/cypress open`
+1. Click on the *Runs* tab of your project
 1. Click *Set up Project to Record*
 1. Copy the string following `--key `
+1. Recordings are available locally and on <https://dashboard.cypress.io/>
 
 See: [Cypress.io - Set up a project to record](https://docs.cypress.io/guides/dashboard/projects.html#Set-up-a-project-to-record)
 
