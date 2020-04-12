@@ -27,6 +27,12 @@ Tip: These tokens and their values should not be encrypted, nor wrapped in quote
 
 Note: `WPUNIT_DB_PASS` is also required. But as it has a blank value, it can't be set in the settings interface. Travis will fallback to `""` when the script runs.
 
+**Update 12.4.2020**: To resolve Octokit 401 error, encrypt the key before adding to Travis:
+
+```
+travis encrypt {GH_TOKEN}
+```
+
 ## Add the package to CC Menu (optional)
 
 1. https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname > Trigger Build
