@@ -34,6 +34,8 @@ sudo gem install travis # once
 travis encrypt {GH_TOKEN}
 ```
 
+In [Travis Deployment v2](https://docs.travis-ci.com/user/deployment-v2/providers/releases/), the token does not need to be specified in the config, if it is named `GITHUB_TOKEN` or `RELEASES_TOKEN`
+
 ## Add the package to CC Menu (optional)
 
 1. https://travis-ci.org/yourtravisusername/wpdtrt-yourpluginname > Trigger Build
