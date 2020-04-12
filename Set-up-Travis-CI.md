@@ -34,7 +34,7 @@ sudo gem install travis # once
 travis encrypt {GH_TOKEN}
 ```
 
-In [Travis Deployment v2](https://docs.travis-ci.com/user/deployment-v2/providers/releases/), the token does not need to be specified in the config, if it is named `GITHUB_TOKEN` or `RELEASES_TOKEN`
+In [Travis Deployment v2](https://docs.travis-ci.com/user/deployment-v2/providers/releases/), the token does not need to be specified in the config, if it is named `GITHUB_TOKEN` or `RELEASES_TOKEN` (TBC - this failed)
 
 ## Add the package to CC Menu (optional)
 
