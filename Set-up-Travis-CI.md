@@ -30,6 +30,7 @@ Note: `WPUNIT_DB_PASS` is also required. But as it has a blank value, it can't b
 **Update 12.4.2020**: To resolve Octokit 401 error, encrypt `GH_TOKEN` before adding to Travis:
 
 ```
+sudo gem install travis # once
 travis encrypt {GH_TOKEN}
 ```
 
