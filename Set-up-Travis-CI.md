@@ -27,7 +27,7 @@ Tip: These tokens and their values should not be encrypted, nor wrapped in quote
 
 Note: `WPUNIT_DB_PASS` is also required. But as it has a blank value, it can't be set in the settings interface. Travis will fallback to `""` when the script runs.
 
-**Update 12.4.2020**: To resolve Octokit 401 error, encrypt `GH_TOKEN` before adding to Travis:
+**Update 12.4.2020**: In an attempt to resolve Octokit 401 error, encrypted `GH_TOKEN` before adding to Travis (this didn't help):
 
 ```
 sudo gem install travis # once
