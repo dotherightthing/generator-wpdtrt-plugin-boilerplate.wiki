@@ -8,7 +8,7 @@
 
 ## Set up
 
-A build script is automatically added by wpdtrt-npm-scripts. See [https://github.com/dotherightthing/wpdtrt-npm-scripts#4-github](.github).
+A build script is automatically added by wpdtrt-npm-scripts. See [.github](https://github.com/dotherightthing/wpdtrt-npm-scripts#4-github).
 
 ## Add API tokens & Database credentials
 
