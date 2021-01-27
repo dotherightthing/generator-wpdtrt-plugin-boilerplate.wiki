@@ -8,6 +8,17 @@
 
 ## Generate tokens
 
+### Cypress.io test recording
+
+1. Name: `CYPRESS_RECORD_KEY`
+1. Open the Cypress *Test Runner*: `./node_modules/.bin/cypress open`
+1. Click on the *Runs* tab of your project
+1. Click *Set up Project to Record*
+1. Copy the string following `--key `
+1. Recordings are available locally and on <https://dashboard.cypress.io/>
+
+See: [Cypress.io - Set up a project to record](https://docs.cypress.io/guides/dashboard/projects.html#Set-up-a-project-to-record)
+
 ### Github API token
 
 An API token provides access to a higher rate limit for API requests, of 5000 requests per hour (usually 60 per hour). This prevents failures when running Composer installs with a lot of nested dependencies.
@@ -56,6 +67,7 @@ This allows you to run builds and use the Yeoman generator on your local system.
   ```
 3. Add these lines to store the tokens there (`export`ing a variable causes it to be inherited by subsequently started processes in the shell session):
   ```
+  export CYPRESS_RECORD_KEY="your_value"
   export GH_TOKEN="your_value"
   export TENON_API_KEY="your_value"
   export WPUNIT_DB_HOST="your_value"
