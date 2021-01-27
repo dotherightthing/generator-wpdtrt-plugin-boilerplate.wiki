@@ -2,7 +2,7 @@
 
 ### Status
 
-* Up to date @ 0.8.6
+* Up to date @ 0.9.0
 
 ***
 
@@ -17,7 +17,7 @@ The API token also provides the necessary permissions for the CI to deploy the r
 1. Name: `GH_TOKEN`
 1. View [your Personal Access Tokens](https://github.com/settings/tokens)
 1. Generate new token
-1. Note: `GH_TOKEN for yourtravisname/wpdtrt-yourpluginname`
+1. Note: `GH_TOKEN for username/wpdtrt-yourpluginname`
 1. Select scopes: `repo` > `public_repo`
 1. Generate token
 1. Copy the generated token
@@ -65,8 +65,8 @@ This allows you to run builds and use the Yeoman generator on your local system.
 4. Save the changes and exit nano: `CONTROL+X, Y(es), ENTER`
 5. Close and reopen the Terminal
 
-## Store the tokens in Travis
+## Store the tokens in Github
 
 This allows you to run CI builds.
 
-See: [Set up Travis CI](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-Travis-CI)
+See: [Set up Github Actions CI](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-Github-Actions-CI)
