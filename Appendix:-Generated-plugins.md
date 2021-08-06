@@ -18,14 +18,18 @@ Most of these are used by [Don't Believe The Hype](https://dontbelievethehype.co
 
 1. [DTRT Anchor Links](https://github.com/dotherightthing/wpdtrt-anchorlinks)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-anchorlinks.svg)
-1. [DTRT Content Sections](https://github.com/dotherightthing/wpdtrt-contentsections)<br>
-![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-contentsections.svg)
+1. [DTRT Conversation](https://github.com/dotherightthing/wpdtrt-conversation)<br>
+![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-conversation.svg)
 1. [DTRT EXIF](https://github.com/dotherightthing/wpdtrt-exif)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-exif.svg)
+1. [DTRT Form](https://github.com/dotherightthing/wpdtrt-form)<br>
+![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-form.svg)
 1. [DTRT Gallery](https://github.com/dotherightthing/wpdtrt-gallery)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-gallery.svg)
 1. [DTRT Map](https://github.com/dotherightthing/wpdtrt-map)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-map.svg)
+1. [DTRT Table](https://github.com/dotherightthing/wpdtrt-table)<br>
+![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-table.svg)
 1. [DTRT Tour Dates](https://github.com/dotherightthing/wpdtrt-tourdates)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-tourdates.svg)
 1. [DTRT Weather](https://github.com/dotherightthing/wpdtrt-weather)<br>
