@@ -12,7 +12,7 @@ A build script is automatically added by wpdtrt-npm-scripts. See [.github](https
 
 ## Add API tokens & Database credentials
 
-1. [Set up environmental variables](https://github.com/username/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables)
+1. [Set up environmental variables](https://github.com/username/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables) (Github Action
 2. Add the following keys to https://github.com/username/wpdtrt-yourpluginname/settings/secrets/actions
-   1. `GH_TOKEN` (Github Personal Access Token). Copy and paste the value of a dedicated or shared Personal Access Token from <https://github.com/settings/tokens>. (I copy the value of the `GH_PAT_WPDTRT_DBTH` token into the plugin's `GH_TOKEN`.)
-   1. `TENON_API_KEY`
+   1. `GH_TOKEN`, see <https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables#github-api-token>
+   1. `TENON_API_KEY`, see <https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables#tenon-api-key>
