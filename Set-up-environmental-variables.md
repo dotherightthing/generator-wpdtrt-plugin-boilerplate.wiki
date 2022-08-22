@@ -4,6 +4,8 @@
 
 * Up to date @ 0.9.0
 
+TODO clarify where these should be generated
+
 ***
 
 ## Generate tokens
@@ -23,15 +25,14 @@ See: [Cypress.io - Set up a project to record](https://docs.cypress.io/guides/da
 
 An API token provides access to a higher rate limit for API requests, of 5000 requests per hour (usually 60 per hour). This prevents failures when running Composer installs with a lot of nested dependencies.
 
-The API token also provides the necessary permissions for the CI to deploy the release zip.
+The API token also provides the necessary permissions for the CI to clone private repositories (using Composer) and to deploy the release zip.
 
 1. Name: `GH_TOKEN`
 1. View [your Personal Access Tokens](https://github.com/settings/tokens)
-1. Generate new token
-1. Note: `GH_TOKEN for username/wpdtrt-yourpluginname`
-1. Select scopes: `repo` > `public_repo`
+1. Generate new token e.g. `GH_TOKEN for username/wpdtrt-yourpluginname`, or reuse an existing token e.g. `GH_PAT_WPDTRT_DBTH`
+1. Select scopes: `repo` > `public_repo` (note: `repo` may be required, see <https://github.com/dotherightthing/wpdtrt-npm-scripts/issues/54>)
 1. Generate token
-1. Copy the generated token
+1. Copy the generated token's value to your plugin repo's `GH_TOKEN`
 
 ### MySQL credentials
 
